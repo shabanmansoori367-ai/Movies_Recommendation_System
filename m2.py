@@ -49,8 +49,8 @@ def login_user(username, password):
 # LOAD MOVIE DATA (Corrected)
 # ==========================================
 df = pd.read_pickle("movies_df.pkl")          # main movie dataset
-similarity = pd.read_pickle("similarity.pkl")  # keep separate
-vectorizer = pd.read_pickle("vectorizer.pkl")  # keep separate
+#similarity = pd.read_pickle("similarity.pkl")  # keep separate
+#vectorizer = pd.read_pickle("vectorizer.pkl")  # keep separate
 
 # ==========================================
 # CLEAN TEXT
@@ -222,3 +222,4 @@ else:
                 </div>
                 """, unsafe_allow_html=True)
             st.markdown("</div>", unsafe_allow_html=True)
+
